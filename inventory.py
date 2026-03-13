@@ -1,9 +1,11 @@
 #inventory system
 import sys
+
+#list of items
 fruits = ["apple", "banana", "orange", "mango", "grape", "pineapple", "kiwi", "strawberry", "watermelon", "papaya"]
 vegetables = ["carrot", "broccoli", "spinach", "cabbage", "cauliflower", "tomato", "potato", "onion", "bell pepper", "cucumber"]
 
-
+#list of functions
 def view_inventory(): 
         var = input("What inventory you wanna see? fruits or vegetables >> ").lower()
         if var == "fruits":
@@ -133,6 +135,7 @@ main()
 
 
     
+
 
 
 
